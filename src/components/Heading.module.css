@@ -1,0 +1,9 @@
+/*O .module é para que eu possa importar classes de diferentes arquivos css e evitar
+  que os nomes colidam por serem iguais*/
+.heading{
+    background-color: brown;
+}
+
+.cyan{
+    color: cyan;
+}

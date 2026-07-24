@@ -1,3 +1,7 @@
+import "./styles/theme.css";
+import "./styles/global.css";
+import { Heading } from "./components/Heading";
+
 //componente
 //exportando o componente
 export function App() {
@@ -8,7 +12,13 @@ export function App() {
     //quando vai colocar o retorno do componente, ele deve ser um único bloco,
     //nesse caso é o react fragment, tag <> ou qualquer outra que englobasse todas as outras.
     <>
-      <h1>Olá, mundo! (do app) </h1>
+      <Heading/>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta mollitia
+        aliquam exercitationem non veritatis similique nostrum, possimus
+        consectetur nam necessitatibus voluptatibus dolore architecto, sapiente
+        vitae, doloremque eligendi molestias harum aspernatur.
+      </p>
     </>
   );
 }
